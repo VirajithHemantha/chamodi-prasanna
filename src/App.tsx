@@ -363,7 +363,6 @@ function Gallery({ lang }: { lang: "si" | "en" }) {
     <section id="gallery" className="relative z-10 mx-auto w-full max-w-2xl px-5 pb-16 pt-6 sm:px-7 sm:pb-24">
       <div className="mb-8 text-center sm:mb-12">
         <h2 className="leading-tight" style={{ fontFamily: `'Noto Sans Sinhala', ${lang === 'en' ? "'Cormorant Garamond'" : "'Abhaya Libre'"}, serif`, fontWeight: 700, color: "#6A2C91", fontSize: "clamp(1.7rem,4.2vw,2.6rem)" }}>{lang === 'si' ? 'සුන්දර මතක' : 'Our Moments'}</h2>
-        <div aria-hidden="true" className="mt-3" style={{ width: "120px", aspectRatio: "2100 / 756", margin: "0 auto", background: "linear-gradient(180deg, #C9A3E6 0%, #9B5FC8 55%, #6A2C91 100%)", WebkitMaskImage: "url(/lotus-mandala/lotus-flourish.svg)", maskImage: "url(/lotus-mandala/lotus-flourish.svg)", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskPosition: "center", maskPosition: "center" }}></div>
       </div>
       <div className="grid grid-cols-3 gap-2.5 sm:gap-4">
         {GALLERY_PHOTOS.map((photo, i) => (
@@ -836,8 +835,6 @@ we begin our forever.`}
                   {lang === 'si' ? 'අපේ සුබ දවස උදා වීමට...' : 'Until our special day...'}
                 </h2>
                 
-                <div aria-hidden="true" className="mt-3" style={{ width: "120px", aspectRatio: "2100 / 756", margin: "0 auto", background: "linear-gradient(180deg, #C9A3E6 0%, #9B5FC8 55%, #6A2C91 100%)", WebkitMaskImage: "url(/lotus-mandala/lotus-flourish.svg)", maskImage: "url(/lotus-mandala/lotus-flourish.svg)", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskPosition: "center", maskPosition: "center" }}></div>
-                
                 <div className="mt-2 mb-8 w-full flex justify-center">
                   <CountdownTimer isDark={false} lang={lang} />
                 </div>
@@ -853,7 +850,6 @@ we begin our forever.`}
                 <h2 className="leading-tight" style={{ fontFamily: `'Noto Sans Sinhala', ${lang === 'en' ? "'Cormorant Garamond'" : "'Abhaya Libre'"}, serif`, fontWeight: 700, color: "#6A2C91", fontSize: "clamp(1.7rem,4.2vw,2.6rem)" }}>
                   {lang === 'si' ? 'උත්සව පිළිවෙල' : 'Timeline'}
                 </h2>
-                <div aria-hidden="true" className="mt-3" style={{ width: "120px", aspectRatio: "2100 / 756", margin: "0 auto", background: "linear-gradient(180deg, #C9A3E6 0%, #9B5FC8 55%, #6A2C91 100%)", WebkitMaskImage: "url(/lotus-mandala/lotus-flourish.svg)", maskImage: "url(/lotus-mandala/lotus-flourish.svg)", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskPosition: "center", maskPosition: "center" }}></div>
               </div>
               
               <div className="relative mx-auto max-w-3xl z-10 flex flex-col gap-12 sm:gap-16">
@@ -889,7 +885,6 @@ we begin our forever.`}
             <section id="venue" className="mx-auto max-w-5xl px-6 py-9 sm:px-7 sm:py-12 relative z-10 w-full">
               <div className="mb-10 text-center sm:mb-14">
                 <h2 className="leading-tight" style={{ fontFamily: `'Noto Sans Sinhala', ${lang === 'en' ? "'Cormorant Garamond'" : "'Abhaya Libre'"}, serif`, fontWeight: 700, color: "#6A2C91", fontSize: "clamp(1.7rem,4.2vw,2.6rem)" }}>{lang === 'si' ? 'උත්සව ස්ථානය' : 'Venue Location'}</h2>
-                <div aria-hidden="true" className="mt-3" style={{ width: "120px", aspectRatio: "2100 / 756", margin: "0 auto", background: "linear-gradient(180deg, #C9A3E6 0%, #9B5FC8 55%, #6A2C91 100%)", WebkitMaskImage: "url(/lotus-mandala/lotus-flourish.svg)", maskImage: "url(/lotus-mandala/lotus-flourish.svg)", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskPosition: "center", maskPosition: "center" }}></div>
               </div>
               <div className="flex flex-col gap-12 sm:gap-16">
                 <div className="grid items-stretch gap-5 sm:gap-8 md:grid-cols-[0.85fr_1.15fr]">
@@ -936,7 +931,6 @@ we begin our forever.`}
 
               <div className="relative mx-auto max-w-lg text-center">
                 <h2 style={{ fontFamily: `'Noto Sans Sinhala', ${lang === 'en' ? "'Cormorant Garamond'" : "'Abhaya Libre'"}, serif`, fontWeight: 700, color: "#6A2C91", fontSize: "clamp(1.7rem,4.6vw,2.4rem)" }}>{lang === 'si' ? 'පැමිණීම දන්වන්න' : 'RSVP'}</h2>
-                <div aria-hidden="true" className="mt-3" style={{ width: "120px", aspectRatio: "2100 / 756", margin: "0 auto", background: "linear-gradient(180deg, #C9A3E6 0%, #9B5FC8 55%, #6A2C91 100%)", WebkitMaskImage: "url(/lotus-mandala/lotus-flourish.svg)", maskImage: "url(/lotus-mandala/lotus-flourish.svg)", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskPosition: "center", maskPosition: "center" }}></div>
                 <p className="mx-auto mt-4 max-w-[44ch] text-[1.12rem] leading-[1.85]" style={{ fontFamily: `'Noto Sans Sinhala', ${lang === 'en' ? "'Cormorant Garamond'" : "'Abhaya Libre'"}, serif`, color: "#7E6A8C" }}>
                   {lang === 'si' ? 'ඔබගේ පැමිණීම අපට මහත් සතුටකි.' : 'Your presence is our greatest joy.'}
                 </p>
@@ -1079,7 +1073,6 @@ we begin our forever.`}
                     ? <span aria-hidden="true" className="font-nimsara" style={{ fontSize: "1.3em" }}>{"ia;=;shs"}</span>
                     : <span className="font-english-title tracking-wide" style={{ fontVariantLigatures: "none" }}>Thank You</span>}
                 </h2>
-                <div aria-hidden="true" className="mt-3" style={{ width: "120px", aspectRatio: "2100 / 756", margin: "0 auto", background: "linear-gradient(180deg, #C9A3E6 0%, #9B5FC8 55%, #6A2C91 100%)", WebkitMaskImage: "url(/lotus-mandala/lotus-flourish.svg)", maskImage: "url(/lotus-mandala/lotus-flourish.svg)", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskPosition: "center", maskPosition: "center" }}></div>
                 <p className="mx-auto mt-6 max-w-[42ch] text-[1.14rem] leading-[1.9] text-[#4A3358]" style={{ fontFamily: `'Noto Sans Sinhala', ${lang === 'en' ? "'Cormorant Garamond'" : "'Abhaya Libre'"}, serif` }}>
                   {lang === 'si' ? 'අපගේ ජීවිතයේ සුන්දරම දිනය ඔබගේ පැමිණීමෙන් සහ ආශිර්වාදයෙන් තවත් අර්ථවත් වනු ඇත. ඔබගේ ආදරයට සහ සුබ පැතුම්වලට අපගේ හෘදයාංගම ස්තුතිය.' : 'Your presence and blessings will make the most beautiful day of our lives even more meaningful. Our heartfelt thanks for your love and good wishes.'}
                 </p>
@@ -1130,8 +1123,6 @@ we begin our forever.`}
                   <MapPin className="h-4 w-4 shrink-0" style={{ color: "#C9A3E6" }} />
                   <span>{lang === 'si' ? `${INVITATION.venue.name} · ${INVITATION.venue.address}` : `${INVITATION.venue.nameEn} · ${INVITATION.venue.addressEn}`}</span>
                 </p>
-
-                <div aria-hidden="true" className="mx-auto mt-8" style={{ width: "150px", height: "54px", background: "linear-gradient(180deg, #F3E6CC, #B57EDC)", WebkitMaskImage: "url(/lotus-mandala/lotus-flourish.svg)", maskImage: "url(/lotus-mandala/lotus-flourish.svg)", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskPosition: "center", maskPosition: "center", opacity: 0.9 }}></div>
 
                 <p className="mt-4 text-[1.12rem]" style={{ fontFamily: `'Noto Sans Sinhala', ${lang === 'en' ? "'Cormorant Garamond'" : "'Abhaya Libre'"}, serif`, fontStyle: lang === 'en' ? "italic" : "normal", color: "#F3E6CC" }}>
                   {lang === 'si' ? 'ඔබගේ ආශීර්වාදය අපට මහත් ශක්තියකි' : 'Your blessings mean the world to us'}
